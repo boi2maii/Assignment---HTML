@@ -1,0 +1,265 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+#container{
+    width: 700px;
+    margin: 0 auto;
+}
+
+header{
+    height: 70px;
+    background-color: rgb(82, 79, 79);
+    background-image: url(img/hinh-nen-xam_1.jpg);
+    position: relative;
+}
+
+header img{
+    position: absolute;
+    top: 3px;
+    left: 0px auto;
+}
+
+nav{
+    height: 40px;
+    background-color: rgb(131, 5, 5);
+}
+
+nav .menu{
+    font-variant: small-caps inherit;
+    font-size: 16px;
+    line-height: 40px;
+}
+
+.menu1 a{
+    color: antiquewhite;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.menu2 a{
+    color: antiquewhite;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.menu{
+    display: flex;
+}
+
+.banner{
+    padding-top: 10px;
+}
+
+a:hover{
+    color: coral;
+    text-decoration: underline;
+}
+
+a:visited{
+    color: cornflowerblue;
+}
+
+marquee{
+    padding-top: 3px;
+    color: rgb(49, 49, 97);
+    font-weight: bold;
+}
+
+article{
+    width: 75%;
+    height: 700px;
+    background-color: rgb(255, 255, 255);
+    float: right;
+}
+
+.column1{
+    width: 30%;
+    height: 210px;
+    float: left;
+    border: 1px solid rgb(154, 150, 150);
+    border-radius: 5px 5px;
+    margin-top: 8px;
+    text-align: center;
+}
+
+.column1 .product1{
+    padding: 10px 10px;
+}
+
+.name{
+    font-weight: bold;
+    padding-bottom: 5px;
+}
+
+.product1 img{
+    width: 130px;
+    height: 120px;
+}
+
+.product1 .cost{
+    padding-bottom: 3px;
+}
+
+.product1 .buy{
+    float: right;
+    padding-left: 7px;
+    font-weight: bold;
+}
+
+.product1 .review{
+    float: left;
+    font-weight: bold;
+}
+
+.column1:hover{
+    box-shadow: 3px 3px 5px 3px rgb(170, 165, 165);
+}
+
+.main1{
+    display: flex;
+    justify-content: space-between;
+}
+
+.main2{
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.main3{
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.buy:hover{
+    border-radius: 3px 3px;
+    background-color: rgb(165, 164, 164);
+    color: whitesmoke;
+}
+
+.review:hover{
+    border-radius: 3px 3px;
+    background-color: rgb(165, 164, 164);
+    color: whitesmoke;
+}
+
+aside{
+    width: 20%;
+    height: 700px;
+    background-color: rgb(255, 255, 255);
+    float: left;
+}
+
+.menu3{
+    border: 2px solid rgb(228, 220, 220);
+    margin-top: 2px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    padding-left: 9px;
+    line-height: 30px;
+    list-style-type: none;
+}
+
+.suggested{
+    background-color: #800000;
+    color: whitesmoke;
+    margin-top: 8px;
+    padding-top: 7px;
+    padding-left: 9px;
+    padding-bottom: 7px;
+    font-weight: bold;
+}
+
+.menu3 li{
+    border-bottom: 1px solid rgb(228, 220, 220);
+}
+
+.menu3 a{
+    font-size: 15px;
+    text-decoration: none;
+    text-align: left;
+}
+
+footer{
+    height: 90px;
+    background-color: rgb(82, 79, 79);
+    clear: both;
+}
+
+.ending{
+    position: relative;
+    top: 10px;
+    left: 5px;
+}
+
+.ending2{
+    position: relative;
+    left: 20px;
+}
+
+.bq{
+    padding-top: 5px;
+    position: relative;
+    float: right;
+    right: 10px;
+    color: whitesmoke;
+}
+
+.hotline{
+    float: right;
+    position: relative;
+    bottom: 45px;
+    right: 150px;
+    color: whitesmoke;
+}
+
+iframe[name = page]{
+    width: 100%;
+    height: 100%;
+}
+
+.introduce{
+    text-align: center;
+    font-weight: bold;
+    font-size: 30px;
+    color: rgb(59, 59, 139);
+}
+
+.address img{
+    width: 30px;
+    position: relative;
+    float: left;
+    padding-top: 0px auto;
+    padding-right: 4px;
+}
+
+.address p{
+    padding-top: 5px;
+}
+
+.call{
+    display: flex;
+}
+
+.call img{
+    width: 30px;
+    height: 30px;
+    padding-top: 12px;
+    padding-right: 3px;
+}
+
+.gmail{
+    display: flex;
+}
+
+.gmail img{
+    width: 30px;
+    height: 30px;
+    padding-top: 10px;
+    padding-right: 4px;
+}
